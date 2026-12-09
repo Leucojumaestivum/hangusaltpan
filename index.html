@@ -40,10 +40,16 @@
       box-sizing: border-box;
     }
 
+    h1,
     h2 {
       margin: 0 0 1rem;
       font-size: 1.125rem;
       text-align: center;
+    }
+
+    .analysis {
+      display: grid;
+      justify-items: center;
     }
 
     .download-links {
@@ -54,7 +60,10 @@
 </head>
 <body>
   <main>
-    <a href="hangusaltpan-report-v2.pdf" target="_blank" rel="noopener">汉沽盐场风电项目选址及环评合规性分析_V2.0.pdf</a>
+    <section class="analysis" aria-labelledby="analysis-title">
+      <h1 id="analysis-title">完整版环评文件问题分析文档</h1>
+      <a href="hangusaltpan-report-v2.pdf" target="_blank" rel="noopener">汉沽盐场风电项目选址及环评合规性分析_V2.0.pdf</a>
+    </section>
 
     <section class="downloads" aria-labelledby="download-title">
       <h2 id="download-title">环评公示文件快捷下载</h2>
