@@ -18,15 +18,51 @@
       font-family: system-ui, sans-serif;
     }
 
+    main {
+      width: min(42rem, 100%);
+      display: grid;
+      gap: 2rem;
+      justify-items: center;
+    }
+
     a {
       color: #0057b8;
       font-size: 1rem;
       text-align: center;
       overflow-wrap: anywhere;
     }
+
+    .downloads {
+      width: 100%;
+      padding: 1.5rem;
+      border: 1px solid #c9d2dc;
+      border-radius: 0.75rem;
+      box-sizing: border-box;
+    }
+
+    h2 {
+      margin: 0 0 1rem;
+      font-size: 1.125rem;
+      text-align: center;
+    }
+
+    .download-links {
+      display: grid;
+      gap: 0.875rem;
+    }
   </style>
 </head>
 <body>
-  <a href="hangusaltpan-report-v2.pdf" target="_blank" rel="noopener">汉沽盐场风电项目选址及环评合规性分析_V2.0.pdf</a>
+  <main>
+    <a href="hangusaltpan-report-v2.pdf" target="_blank" rel="noopener">汉沽盐场风电项目选址及环评合规性分析_V2.0.pdf</a>
+
+    <section class="downloads" aria-labelledby="download-title">
+      <h2 id="download-title">环评公示文件快捷下载</h2>
+      <div class="download-links">
+        <a href="environmental-disclosure-hangu-yangjiapo-first.pdf" target="_blank" rel="noopener">鲁能天津滨海新区汉沽街道及杨家泊镇风电项目第一次公示</a>
+        <a href="environmental-disclosure-zhaishang-second-draft.pdf" target="_blank" rel="noopener">鲁能天津滨海新区寨上街道风电项目第二次公示征求意见稿</a>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
